@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appshots"
+version = "0.1.0"
+description = "Take screenshots of any web app for README docs — configurable, reusable, zero-code"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+appshots = "appshots.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["appshots*"]
